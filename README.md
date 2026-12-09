@@ -49,7 +49,7 @@ anushesh = {
 | [**Legal Contract Analyzer**](https://github.com/Anushesh88/Legal-Contract-Analyzer) | Answers questions about contracts and cites the exact page | 510+ CUAD contracts · under 800 ms API latency | LangChain, ChromaDB, Groq, FastAPI |
 | [**Spotify-Style Recommender**](https://github.com/Anushesh88/spotify-mlops-recsys) | Picks your next 10 songs out of 1.15M | 120 ms top-10 · 0.81 ROC-AUC · 80% recall | PyTorch Two-Tower, FAISS, XGBoost |
 | [**Multimodal Stock Predictor**](https://github.com/Anushesh88/Stock-Price-Predictor-NLP) | Reads news and price data together to call the next move | +33.7% net return, 340-day backtest after 5 bps costs | BiLSTM, FinBERT, gated attention |
-| [**Distributed URL Shortener**](https://github.com/Anushesh88/URL-Shortner) | A link shortener that survives traffic spikes and cache failures | 300+ req/s in a local load test · 100% rate-limit enforcement | FastAPI, Redis + Lua, PostgreSQL, Nginx |
+| [**Distributed URL Shortener**](https://github.com/Anushesh88/URL-Shortner) | A link shortener that survives traffic spikes and cache failures | 625 req/s at 85 ms P95, zero errors, 2 API nodes (CI load test) | FastAPI, Redis + Lua, PostgreSQL, Nginx |
 | [**Receipt Studio**](https://github.com/Anushesh88/Recipt-Studio) · [live](https://receipt-studio-5tp.pages.dev) | Design a bill once, then send GST invoices on WhatsApp | 20 templates · GST rule-46 fields · UPI QR | React, FastAPI, WeasyPrint |
 | [**Image Caption Generator**](https://github.com/Anushesh88/Image-Caption-Generator) | Writes a sentence describing a photo | Flickr8k · BLEU evaluation | ResNet50, LSTM, GloVe |
 
