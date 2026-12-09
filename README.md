@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a855f7,100:f472b6&height=200&section=header&text=Anushesh%20Jumale&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20B.Tech%20(Hons.)%20%40%20IIT%20Kharagpur&descAlignY=56&descSize=18" />
 
 <a href="https://anushesh88.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22D3EE&background=FFFFFF00&center=true&vCenter=true&width=720&height=50&lines=I+build+computer+vision+models;RAG+pipelines+with+page-level+citations;Recommenders+over+1.15M+songs+in+120+ms;Open+to+full-time+AI%2FML+roles+(2027)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22D3EE&background=FFFFFF00&center=true&vCenter=true&width=720&height=50&lines=I+build+computer+vision+models;RAG+pipelines+with+page-level+citations;Recommenders+over+1.15M+songs+in+50+ms;Open+to+full-time+AI%2FML+roles+(2027)" alt="Typing SVG" />
 </a>
 
 <p>
@@ -46,9 +46,9 @@ anushesh = {
 
 | Project | What it does | Highlights | Stack |
 |---|---|---|---|
-| [**Legal Contract Analyzer**](https://github.com/Anushesh88/Legal-Contract-Analyzer) | Answers questions about contracts and cites the exact page | 510+ CUAD contracts · under 800 ms API latency | LangChain, ChromaDB, Groq, FastAPI |
-| [**Spotify-Style Recommender**](https://github.com/Anushesh88/spotify-mlops-recsys) | Picks your next 10 songs out of 1.15M | 120 ms top-10 · 0.81 ROC-AUC · 80% recall | PyTorch Two-Tower, FAISS, XGBoost |
-| [**Multimodal Stock Predictor**](https://github.com/Anushesh88/Stock-Price-Predictor-NLP) | Reads news and price data together to call the next move | +33.7% net return, 340-day backtest after 5 bps costs | BiLSTM, FinBERT, gated attention |
+| [**Legal Contract Analyzer**](https://github.com/Anushesh88/Legal-Contract-Analyzer) | Answers questions about contracts and cites the exact page | 2,400+ chunks from 13 CUAD contracts · top-10 retrieval with page citations | LangChain, ChromaDB, Groq, FastAPI |
+| [**Spotify-Style Recommender**](https://github.com/Anushesh88/spotify-mlops-recsys) | Picks your next 10 songs out of 1.15M | 50 ms P95 for top-10 · 0.81 ROC-AUC · 80% recall | PyTorch Two-Tower, FAISS, XGBoost |
+| [**Multimodal Stock Predictor**](https://github.com/Anushesh88/Stock-Price-Predictor-NLP) | Reads news and price data together to call the next move | 4,500+ filings and news aligned to prices · non-overlapping backtest | BiLSTM, FinBERT, attention |
 | [**Distributed URL Shortener**](https://github.com/Anushesh88/URL-Shortner) | A link shortener that survives traffic spikes and cache failures | 625 req/s at 85 ms P95, zero errors, 2 API nodes (CI load test) | FastAPI, Redis + Lua, PostgreSQL, Nginx |
 | [**Receipt Studio**](https://github.com/Anushesh88/Recipt-Studio) · [live](https://receipt-studio-5tp.pages.dev) | Design a bill once, then send GST invoices on WhatsApp | 20 templates · GST rule-46 fields · UPI QR | React, FastAPI, WeasyPrint |
 | [**Image Caption Generator**](https://github.com/Anushesh88/Image-Caption-Generator) | Writes a sentence describing a photo | Flickr8k · BLEU evaluation | ResNet50, LSTM, GloVe |
